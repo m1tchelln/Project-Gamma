@@ -103,10 +103,6 @@ Explosion:
 Final Gambit:
     - If AI's hp > Player's hp and AI is faster:
         - 50% chance: +4, 50% chance: +3
-Heal Pulse:
-    - If AI Heal Pulse user is faster than both of the Players' pokemon and ally's hp < 50%: +2 targeting ally
-Pollen Puff:
-    - If AI Pollen Puff user is faster than both of the Players' pokemon and ally's hp < 50%: +2 targeting ally
 Disable:
     - If AI is faster, Player is not holding mental herb, Player used a move last turn:
         - If Player's last-used move KOs the AI's mon: +3
@@ -125,9 +121,6 @@ Beat Up:
             - If partner hp >= 75%: +2
 Surf:
     - If partner has the ability Steam Engine: +3
-No Retreat:
-    - If not discouraged to setup: +5
-    - If the user is already trapped: -20
 Shed Tail:
     - Does the same checks as all other pivot moves
     - If user is faster than player's mon: +5

@@ -6002,7 +6002,14 @@ void AbilityChangeScore(enum BattlerId battlerAtk, enum BattlerId battlerDef, en
     else if (effect == EFFECT_OVERWRITE_ABILITY)
         abilityAtk = GetMoveOverwriteAbility(move);
 
-    if (effect == EFFECT_DOODLE || effect == EFFECT_ROLE_PLAY || effect == EFFECT_SKILL_SWAP)
+    if (effect == EFFECT_SKILL_SWAP && abilityAtk == ABILITY_INTIMIDATE) {
+        if (isTargetingPartner) 
+            ADJUST_SCORE_PTR(GOOD_EFFECT);
+        if (partnerAbility == ABILITY_COMPETITIVE && !isTargetingPartner) 
+            ADJUST_SCORE_PTR(BEST_EFFECT);
+        
+    }
+    else if (effect == EFFECT_DOODLE || effect == EFFECT_ROLE_PLAY || effect == EFFECT_SKILL_SWAP)
     {
         if (partnerHasBadAbility && effect == EFFECT_DOODLE)
             ADJUST_SCORE_PTR(DECENT_EFFECT);
