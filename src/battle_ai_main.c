@@ -4424,7 +4424,7 @@ static s32 AI_CalcMoveEffectScore(enum BattlerId battlerAtk, enum BattlerId batt
         break;
     case EFFECT_FINAL_GAMBIT:
         if (gAiThinkingStruct->aiFlags[battlerAtk] & AI_FLAG_WILL_SUICIDE)
-            ADJUST_SCORE(DECENT_EFFECT);
+            ADJUST_SCORE(GOOD_EFFECT);
         break;
     case EFFECT_MIRROR_MOVE:
         if (incomingMove && GetMoveEffect(incomingMove) != GetMoveEffect(move))

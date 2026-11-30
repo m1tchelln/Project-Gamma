@@ -102,7 +102,8 @@ Explosion:
         - 50% chance: +5, 50% chance: +3
 Final Gambit:
     - If AI's hp > Player's hp and AI is faster:
-        - 50% chance: +4, 50% chance: +3
+        - 50% chance: +3
+      Else: -10
 Disable:
     - If AI is faster, Player is not holding mental herb, Player used a move last turn:
         - If Player's last-used move KOs the AI's mon: +3
