@@ -3409,7 +3409,7 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
                  && aiData->effectiveness[battlerAtk][battlerAtkPartner][gAiThinkingStruct->movesetIndex] >= UQ_4_12(2.0)
                  && isFriendlyFireOK)
                 {
-                    ADJUST_SCORE(GOOD_EFFECT);
+                    ADJUST_SCORE(DECENT_EFFECT);
                 }
                 break;
             default:
@@ -3565,7 +3565,7 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
                 {
                     if (moveTarget == TARGET_FOES_AND_ALLY)
                     {
-                        ADJUST_SCORE(DECENT_EFFECT);
+                        ADJUST_SCORE(GOOD_EFFECT);
                     }
                     RETURN_SCORE_PLUS(WEAK_EFFECT);
                 }
@@ -3694,6 +3694,18 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
 
             switch (effect)
             {
+            case EFFECT_NON_VOLATILE_STATUS:
+                switch (nonVolatileStatus)
+                {
+                case MOVE_EFFECT_POISON:
+                case MOVE_EFFECT_TOXIC:
+                case MOVE_EFFECT_BURN:
+                    if (HasMoveWithEffect(battlerDef, EFFECT_FACADE) || atkPartnerAbility == ABILITY_GUTS)
+                        ADJUST_SCORE(2);
+                    break;
+                default:
+                    break;
+                }
             case EFFECT_DOODLE:
             case EFFECT_ENTRAINMENT:
             case EFFECT_GASTRO_ACID:
@@ -4281,9 +4293,12 @@ static s32 AI_CalcHoldEffectMoveScore(enum BattlerId battlerAtk, enum BattlerId 
         {
             ADJUST_SCORE(GOOD_EFFECT);
         }
-        else
-        {
-            ADJUST_SCORE(AWFUL_EFFECT);
+    }
+    break;
+    case HOLD_EFFECT_THROAT_SPRAY:
+    {
+        if (IsSoundMove(move)) {
+            ADJUST_SCORE(1);
         }
     }
     break;
@@ -4631,6 +4646,8 @@ static s32 AI_CalcMoveEffectScore(enum BattlerId battlerAtk, enum BattlerId batt
             break;
         else if (gBattleMons[battlerAtk].volatiles.battlerWithSureHit == battlerDef + 1)
             ADJUST_SCORE(BEST_EFFECT);
+        else if (HasMoveEffect(battlerAtk, EFFECT_STOMPING_TANTRUM)) 
+            ADJUST_SCORE(DECENT_EFFECT);
         break;
     case EFFECT_MEAN_LOOK:
         if (ShouldTrap(battlerAtk, battlerDef, move, DONT_CONSIDER_WRAP_DAMAGE))
@@ -4720,6 +4737,10 @@ static s32 AI_CalcMoveEffectScore(enum BattlerId battlerAtk, enum BattlerId batt
         {
             if (CanTargetMoveFaintAi(aiData->lastUsedMove[battlerDef], battlerDef, battlerAtk, 1))
                 ADJUST_SCORE(GOOD_EFFECT); // Disable move that can kill attacker
+            if (aiData->holdEffects[battlerDef] == HOLD_EFFECT_CHOICE_BAND || aiData->holdEffects[battlerDef] == HOLD_EFFECT_CHOICE_SCARF || aiData->holdEffects[battlerDef] == HOLD_EFFECT_CHOICE_SPECS)
+            {
+                ADJUST_SCORE(DECENT_EFFECT);
+            }
         }
         break;
     case EFFECT_ENCORE:
@@ -4865,7 +4886,7 @@ static s32 AI_CalcMoveEffectScore(enum BattlerId battlerAtk, enum BattlerId batt
     case EFFECT_MIRACLE_EYE:
         if (gBattleMons[battlerDef].statStages[STAT_EVASION] > DEFAULT_STAT_STAGE
           || (IS_BATTLER_OF_TYPE(battlerDef, TYPE_DARK) && (HasMoveWithType(battlerAtk, TYPE_PSYCHIC))))
-            ADJUST_SCORE(DECENT_EFFECT);
+            ADJUST_SCORE(GOOD_EFFECT);
         break;
     case EFFECT_PERISH_SONG:
         if (IsBattlerTrapped(battlerAtk, battlerDef))
