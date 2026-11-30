@@ -2061,8 +2061,8 @@ static u32 GetValidSwitchinCandidate(u32 validMonIds, enum BattlerId battler, u3
             return RandomBitIndex(RNG_AI_RANDOM_VALID_SWITCHIN_MID_BATTLE, validMonIds); // Can't pass this anything with no set bits
     }
 
-    // Pick last valid mon in party order
-    for (s32 monIndex = (lastId-1); monIndex > 0; monIndex--)
+    // Pick first valid mon in party order
+    for (s32 monIndex = 1; monIndex < lastId; monIndex++)
     {
         if (validMonIds & (1 << monIndex))
             return monIndex;

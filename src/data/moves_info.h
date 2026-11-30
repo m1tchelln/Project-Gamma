@@ -19382,7 +19382,7 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "Hit everything and faint.\n"
             "Powers up on Misty Terrain."),
         .effect = EFFECT_TERRAIN_BOOST,
-        .power = 100,
+        .power = 250,
         .type = TYPE_FAIRY,
         .accuracy = 100,
         .pp = 5,

@@ -1,5 +1,8 @@
+----------Damage Rolls--------------------------
+- AI calculates all damage as the median (8th) roll
+
 ----------Post KO Switch-In----------------------
-AI deaults to reverse party order, but prioritizes pokemon in this order:
+AI deaults to party order, but prioritizes pokemon in this order:
 - Fast KOs
 - Slow KOs
 - Safely fast two-shots
@@ -15,11 +18,31 @@ AI deaults to reverse party order, but prioritizes pokemon in this order:
 - Most damage (least amount of hits needed to KO): +1
 - No Damage / Fails: -20
 
+
 ----------Mid-turn Switch AI-------------------------
+- Avoid switch if any:
+    - +2 in any stat
+
+- No truant switch
+- No "free turn" switch
 - No longer switches to immunity
 - No longer switches due to "bad odds"
 - No longer switches to trapper
-- 50% chance to switch if encored into bad move (ex. non-damaging moves)
+- No longer switches if -2 in a stat
+- No longer switches due to yawn
+- No longer switches due to statuses including:
+    - Badly Poisoned
+    - Cursed
+    - Nightmare
+    - Seeded
+    - Infatuation
+- No longer switches after intimidated
+
+- Perish song on final count: 100%
+- All bad moves: 50%
+- After using Wish: 50%
+- encored into bad move / status: 50%
+
 
 ---------Low Accuracy Move (<=85%) AI--------
 - If holding blunder policy: +3

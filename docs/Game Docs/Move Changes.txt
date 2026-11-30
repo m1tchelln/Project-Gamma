@@ -56,7 +56,6 @@ Changed to 100 accuracy:
 - Baddy Bad
 - Sonic Boom
 - Hyper Beam
-- Leech Seed
 - Matcha Gotcha
 - Rock Throw
 - Rock Slide
