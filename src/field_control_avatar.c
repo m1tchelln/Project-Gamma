@@ -836,7 +836,7 @@ static void UpdateFriendshipStepCounter(void)
     int i;
 
     (*ptr)++;
-    (*ptr) %= 128;
+    (*ptr) %= 2;
     if (*ptr == 0)
     {
         struct Pokemon *mon = gParties[B_TRAINER_PLAYER];

@@ -1,4 +1,17 @@
 
+Generation Mecahnics:
+- Unless stated otherwise, assume a mechanic is based on modern gen mechanics
+- Paralysis drop speed to 1/4
+- All 2-5 multi-move hits have an equal chance of any amount of hits
+
+Misc:
+- In tag battles, the player can see who their partner is targeting
+- Every other step increases friendship by 200 for every party member
+- Fishing is always guaranteed to encounter a pokemon
+
 Moves:
 - Thunder wave never misses when used by an Electric Type
 - Leech Seed never misses when used by a Grass Type
+
+Items:
+- Gems apply a 1.5x boost
