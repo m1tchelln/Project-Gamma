@@ -3133,6 +3133,7 @@ static s32 AI_DoubleBattle(enum BattlerId battlerAtk, enum BattlerId battlerDef,
 {
     // move data
     enum BattleMoveEffects effect = GetMoveEffect(move);
+    enum MoveEffect nonVolatileStatus = GetMoveNonVolatileStatus(move);
     enum MoveTarget moveTarget = AI_GetBattlerMoveTargetType(battlerAtk, move);
     // ally data
     enum BattlerId battlerAtkPartner = GetPartnerBattler(battlerAtk);
@@ -4646,7 +4647,7 @@ static s32 AI_CalcMoveEffectScore(enum BattlerId battlerAtk, enum BattlerId batt
             break;
         else if (gBattleMons[battlerAtk].volatiles.battlerWithSureHit == battlerDef + 1)
             ADJUST_SCORE(BEST_EFFECT);
-        else if (HasMoveEffect(battlerAtk, EFFECT_STOMPING_TANTRUM)) 
+        else if (HasMoveWithAIEffect(battlerAtk, EFFECT_STOMPING_TANTRUM)) 
             ADJUST_SCORE(DECENT_EFFECT);
         break;
     case EFFECT_MEAN_LOOK:

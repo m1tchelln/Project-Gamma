@@ -5690,8 +5690,8 @@ u32 IncreaseSubstituteMoveScore(enum BattlerId battlerAtk, enum BattlerId battle
     else if (effect == EFFECT_SHED_TAIL) // Shed Tail specific
     {
         if ((ShouldPivot(battlerAtk, battlerDef, move))
-        && (HasAnyKnownMove(battlerDef) && (GetBestDmgFromBattler(battlerDef, battlerAtk, AI_DEFENDING) < gBattleMons[battlerAtk].maxHP / 2)) 
-        || gBattleMons[battlerAtk].speed >= gBattleMons[battlerDef].speed)
+        && (((HasAnyKnownMove(battlerDef) && (GetBestDmgFromBattler(battlerDef, battlerAtk, AI_DEFENDING) < gBattleMons[battlerAtk].maxHP / 2))) 
+        || gBattleMons[battlerAtk].speed >= gBattleMons[battlerDef].speed))
             scoreIncrease += BEST_EFFECT;
     }
 
