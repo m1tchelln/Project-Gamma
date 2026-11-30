@@ -1,0 +1,4 @@
+
+Moves:
+- Thunder wave never misses when used by an Electric Type
+- Leech Seed never misses when used by a Grass Type

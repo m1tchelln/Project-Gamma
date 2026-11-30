@@ -1,0 +1,6 @@
+Qwilfish: Barb Barage lv18
+Stantler: Psyshield Bash lv30
+Typhlosion: Overheat lv68, Eruption lv75
+Typhlosion-Hisui: Overheat lv68, Eruption lv75
+Dachsbun no longer learns Baton Pass
+Luxray: Ice Fang, Thunder Fang, Fire Fang Lv1

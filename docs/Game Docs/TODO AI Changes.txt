@@ -1,0 +1,127 @@
+----------Post KO Switch-In----------------------
+AI deaults to reverse party order, but prioritizes pokemon in this order:
+- Fast KOs
+- Slow KOs
+- Safely fast two-shots
+- Safely Slow two-shots
+- Trapper Mon
+- Should switch in with baton pass
+- Deals most damage, does not get OHKO'd
+
+
+----------Basic AI scores for reference-----------
+- Fast kill: +6 (AI sees ties as it being faster)
+- Slow kill: +4
+- Most damage (least amount of hits needed to KO): +1
+- No Damage / Fails: -20
+
+----------Mid-turn Switch AI-------------------------
+- No longer switches to immunity
+- No longer switches due to "bad odds"
+- No longer switches to trapper
+- 50% chance to switch if encored into bad move (ex. non-damaging moves)
+
+---------Low Accuracy Move (<=85%) AI--------
+- If holding blunder policy: +3
+
+-----------Spread Move AI (doubles)------------------
+- Spread damage move: +1
+- If player has a pokemon with Wide Guard on the field: -1
+
+-----------Priority Move AI-----------------
+- If ai sees that player can fast-kill: +5
+
+----------Item Effect AI Adjustments--------
+- Weakness Policy:
+    - In doubles:
+        - If ally is holding weakness policy and move hits for super-effective damage: +2
+- Throat Spray:
+    - If sound move: +1
+- Red Card:
+    - Mean Look: -10
+
+----------Ability AI---------------------
+Justified:
+    - If targeting partner with dark type damaging move: +2
+        - Only applies if:
+            - Partner has physical attacks
+            - This dark move cannot faint the partner
+
+---------Move Effect AI Adjustments----------
+
+Pivot moves:
+    - The there are other memebers in the AI's party:
+        - If attacker is Palafin-zero: +4
+        - Unless given a reason not to, pivot moves get a default: +2  
+            (previously, the default was to never pivot unless there was a reason to)
+    - Reasons not to pivot:
+        - If switching in the AI's party pokemon to faint from hazards: -10
+        - If the opponent is faster and the move is teleport: -10
+Perish effect moves:
+    - If defender is trapped: +4
+Skill Swap:
+    - In doubles
+        - If attacker has ability Intimidate: +3 targeting partner
+        - If attacker has abilility Intimidate and partner has ability Competitive: +4 
+Trick Room:
+    - If the average speed of ai's side is slower than the average speed of the player's: +4
+    - If trick room is up and the average speed of ai's side is faster than the average speed of the player's: +4
+Tailwind: 
+    - In singles:
+        - If ai is slower than player: +3
+    - In doubles:
+        - If the average speed of ai's side is slower than the average speed of the player's: +5
+Explosion:
+    - If 30% <= AI's hp < 50%: 
+        - 50% chance: +3, 50% chance: +0
+    - If AI's hp < 30%
+        - 50% chance: +5, 50% chance: +3
+Final Gambit:
+    - If AI's hp > Player's hp and AI is faster:
+        - 50% chance: +4, 50% chance: +3
+Heal Pulse:
+    - If AI Heal Pulse user is faster than both of the Players' pokemon and ally's hp < 50%: +2 targeting ally
+Pollen Puff:
+    - If AI Pollen Puff user is faster than both of the Players' pokemon and ally's hp < 50%: +2 targeting ally
+Disable:
+    - If AI is faster, Player is not holding mental herb, Player used a move last turn:
+        - If Player's last-used move OHKOs the AI's mon: +3
+        - If Player's mon is holding a choice item: +2
+OHKO moves:
+    - If AI can't miss (ex. Laser Focus, No Guard): +10
+    - If AI has Stomping Tantrum or Temper Flare: +2
+Will-O-Wisp:
+    - Targeting partner:
+        - If partner has the ability Guts or the move Facade: +2
+Beat Up:
+    - Targeting partner:
+        - If partner has Justified (and some common sense conditions): +2
+        - If partner has Stamina:
+            - If partner hp >= 90%: +3
+            - If partner hp >= 75%: +2
+Simple Beam:
+    - Targeting partner:
+        - If partner has a certain setup move (including dragon dance, quiver dance, 
+        and shell smash) and has hp >= 70%: +3
+Surf:
+    - If partner has the ability Steam Engine: +3
+Coaching:
+    - If user is faster than ally: +3
+    - If user is speed tied or slower than ally: +2
+No Retreat:
+    - If not discouraged to setup: +5
+    - If the user is already trapped: -20
+Court Change:
+    - If the user's side has any hazards, and the target's has none: +2
+        - Otherwise: -10
+Shed Tail:
+    - Does the same checks as all other pivot moves
+    - If user is faster than player's mon: +5
+    - If user is slower than player's mon and player's highest damaging move does less than 50%: +5
+Salt Cure:
+    - If player has steel or water mon: +1
+        - Otherwise: +2
+Assurance:
+    - If partner is faster and is using an attacking move that turn: +1
+Substitute/Shed Tail:
+    - Score increases only have a 75% chance of happening

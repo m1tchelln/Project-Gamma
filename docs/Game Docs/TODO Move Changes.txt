@@ -1,0 +1,125 @@
+BP changes:
+Misty Explosion: 100 -> 250
+
+Changed pp:
+- Bulk Up: 20 -> 1
+- Calm Mind: 20 -> 1
+- Dragon Dance: 20 -> 1
+- Growth: 20 -> 2
+- Hone Claws: 15 -> 2
+- Nasty Plot: 20 -> 1
+- Quiver Dance: 20 -> 1
+- Shift Gear: 10 -> 1
+- Swords Dance: 20 -> 1
+- Work up: 30 -> 2
+- Howl: 40 -> 2
+
+Effect Changes:
+- Rock Smash: 100% def drop
+
+Recuced accuracy:
+- V-Create: 95 -> 85
+
+Changed to 95 accuracy:
+- Ceaseless Edge
+- Stone Axe
+
+Changed to 100 accuracy:
+- Cut
+- Fly
+- Razor Leaf
+- String Shot
+- Icy Wind
+- Sacred Fire
+- Metal Claw
+- Crush Claw
+- Air Cutter
+- Mud Shot
+- Air Slash
+- Thunder Fang
+- Ice Fang
+- Fire Fang
+- Electroweb
+- Drill Run
+- Razor Shell
+- Night Daze
+- Snarl
+- High Horsepower
+- Strange Steam
+- Steel Beam
+- Chloroblast
+- Triple Dive
+- Rock Tomb
+- Heat Wave
+- Pin Missle
+- Glitzy Glow
+- Baddy Bad
+- Sonic Boom
+- Hyper Beam
+- Leech Seed
+- Matcha Gotcha
+- Rock Throw
+- Rock Slide
+- Hyper Fang
+- Super Fang
+- Steel Wing	
+- Heat Wave
+- Blaze Kick
+- Blast Burn
+- Hydro Cannon
+- Frenzy Plant
+- Overheat
+- Sky Uppercut
+- Psycho Boost
+- Hammer Arm
+- Aqua Tail
+- Giga Impact
+- Zen Headbutt
+- Draco Meteor
+- Leaf Storm
+- Rock Wrecker
+- Circle Throw
+- Frost Breath
+- Dragon Tail
+- Dual Chop
+- Leaf Tornado
+- Icicle Crash
+- Belch
+- Play Rough
+- Ice Hammer
+- Fleur Cannon
+- Nature's Madness
+- Scale Shot
+- Meteor Beam
+- Skitter Smack
+- Dual Wingbeat
+- Thunder Cage
+- Psyshield Bash
+- Mystical Power
+- Ruination
+- Meteor Mash
+- Rock Blast
+- Poison Gas
+- Double Hit
+- Thunder Wave
+- Freezy Frost
+- Sappy Seed
+- Syrup Bomb
+- Mega Punch
+- Take Down
+- Screech
+- Bone Club
+- Octazooka
+- Metal Sound
+- Muddy Water
+- Bounce
+- Mud Bomb
+- Mirror Shot
+- Whirlpool
+- Fire Spin
+- Sand Tomb
+- Clamp
+- Sparkly Swirl
+- Submission
+- Head Smash
+- Fury Swipes
