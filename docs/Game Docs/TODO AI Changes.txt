@@ -9,7 +9,9 @@ AI deaults to party order, but prioritizes pokemon in this order:
 - Safely fast two-shots
 - Safely Slow two-shots
 - Trapper Mon
-- Should switch in with baton pass
+- "wins 1v1"
+    - faster and ko's in <= hits or
+    - slower and ko's in < hits
 - Deals most damage, does not get OHKO'd
 
 
@@ -25,7 +27,7 @@ AI deaults to party order, but prioritizes pokemon in this order:
     - +2 in any stat
 
 - No truant switch
-- No "free turn" switch
+- No "free turn" switch (ex. player uses Fly/Dive)
 - No longer switches to immunity
 - No longer switches due to "bad odds"
 - No longer switches to trapper
